@@ -38,5 +38,13 @@
     "food": "No plan, check your text",
     "notes": "we're on but i don't have a plan",
 	"type": "On"
+  },
+	{
+    "title": "Jotties",
+    "date": "2026-12-9",
+    "time": "19:00",
+    "food": "probably going to make chili for the chilly wather",
+    "notes": "",
+	"type": "On"
   }
 ]
